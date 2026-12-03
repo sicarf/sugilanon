@@ -1,0 +1,17 @@
+bamboo_cluster low
+banana_plant low
+broken_stump low
+bush low
+fern low
+grass_tuft low
+hollow_log low
+leaf_pile low
+luminous_flowers low
+moss_boulder low
+mushrooms low
+rock_cluster low
+sapling low
+stone_pedestal low
+broken_arch low
+hanging_roots hang
+vine hang

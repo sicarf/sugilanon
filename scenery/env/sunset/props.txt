@@ -1,0 +1,12 @@
+dry_shrub low
+dead_sapling low
+dry_reeds low
+dry_fern low
+broken_stump low
+hollow_log low
+cracked_boulder low
+ruin_pillar low
+root_arch low
+bamboo_fence low
+torch low
+hanging_roots hang

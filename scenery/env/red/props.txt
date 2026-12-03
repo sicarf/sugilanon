@@ -1,0 +1,12 @@
+ash_fern low
+thorn_bush low
+charred_sapling low
+cracked_boulder low
+red_fungi low
+coal_pile low
+charred_log low
+split_stump low
+broken_brazier low
+ruin_pillar low
+warning_stone low
+hanging_roots hang

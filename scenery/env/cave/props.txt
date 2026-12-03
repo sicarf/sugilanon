@@ -1,0 +1,14 @@
+crystal_cyan low
+crystal_violet low
+crystal_pink low
+crystal_garden low
+glow_mushrooms low
+ore_rock low
+puddle low
+stalagmite low
+stalagmite_small low
+cave_fern low
+stalactite hang
+stalactite_small hang
+hanging_crystals hang
+hanging_roots hang
